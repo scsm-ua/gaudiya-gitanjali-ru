@@ -2,6 +2,7 @@
 page: 8
 first_line: Введение
 no-author: 1
+lastmod: 2026-10-24
 ---
 
 # Введение

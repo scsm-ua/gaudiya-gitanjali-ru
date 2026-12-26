@@ -5,6 +5,7 @@ styles:
   verses:
     inline:
       bold: false
+lastmod: 2026-10-24
 ---
 
 # Шри Шри Према-дхама-дева-стотрам
